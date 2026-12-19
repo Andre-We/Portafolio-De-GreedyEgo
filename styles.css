@@ -21,6 +21,7 @@ h1,h2,h3,p{margin-top:0}
 h1{font:600 clamp(54px,7.2vw,92px)/.99 var(--serif);letter-spacing:-.045em;margin-bottom:28px}
 h1 span{color:var(--gold)}
 .intro{max-width:700px;color:#b5b1a9;font-size:17px;line-height:1.82;margin:0 0 30px}
+.intro p{margin:0 0 14px}.intro .intro-list-title{margin:18px 0 8px;color:var(--cream);font-weight:600}.intro-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}.intro-list li{position:relative;padding-left:19px;color:#b5b1a9}.intro-list li::before{content:'—';position:absolute;left:0;color:var(--gold)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
 .button{min-height:54px;padding:0 23px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:11px;font:600 14px var(--sans);text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
 .button:hover,.contact-button:hover{transform:translateY(-2px)}
