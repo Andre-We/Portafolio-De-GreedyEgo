@@ -1,0 +1,7 @@
+# GitHub Pages should publish the portfolio, not Manus project notes.
+exclude:
+  - architecture.md
+  - evidence-sources.md
+  - requirements.md
+  - manus-routes.json
+  - package.json
