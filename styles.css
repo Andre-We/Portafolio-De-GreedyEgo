@@ -6,7 +6,7 @@ body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--sans);fo
 .ambient{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 95% 44%,rgba(174,126,26,.11),transparent 32%),radial-gradient(ellipse at 4% 5%,rgba(189,146,48,.07),transparent 25%)}
 .topbar{height:80px;max-width:1240px;margin:auto;padding:0 48px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08)}
 .brand{display:flex;align-items:center;gap:15px;color:var(--cream);text-decoration:none;font:600 22px var(--serif);letter-spacing:-.4px}
-.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#f6d773,#c89628);color:#171107;font:700 20px var(--serif);box-shadow:0 0 30px rgba(224,175,54,.12)}
+.brand-mark{display:block;width:42px;height:42px;flex:none;border-radius:50%;object-fit:cover;object-position:center;border:1px solid rgba(255,255,255,.14);background:#141414;box-shadow:0 0 30px rgba(224,175,54,.12)}
 nav{display:flex;align-items:center;gap:26px}
 .nav-link,.nav-cta{color:var(--muted);font-size:14px;text-decoration:none;transition:color .2s}
 .nav-link:hover,.footer a:hover{color:var(--gold)}
