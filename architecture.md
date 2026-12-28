@@ -4,7 +4,7 @@ Sitio estático de una página, HTML semántico, CSS responsive y JavaScript van
 
 ## Diseño
 
-Se conserva la estética editorial oscura y dorada: fondo carbón, acentos dorados, marfil cálido, serif en titulares, sans-serif en párrafos, monoespaciada para IPs, bordes finos y tarjetas redondeadas. Las tarjetas de experiencia son una cuadrícula de dos columnas en escritorio y una columna en móvil; cada tarjeta dispone el logo a la izquierda, nombre/fecha/cargo/dominio a la derecha y descripción en una fila inferior. Las seis habilidades usan tarjetas compactas en dos columnas para escritorio y una columna en móvil. La sección de documentos usa previsualizaciones claras sobre tarjetas oscuras, con el enlace al original claramente visible. Los textos de las capturas no se reescriben. No se almacenan PDFs completos dentro del directorio público.
+La estética editorial utiliza fondo borgoña profundo, tarjetas en tonos vino, acentos rojo carmesí y texto blanco/gris claro, inspirados en las portadas gráficas del propietario. Se mantienen las tipografías serif en titulares, sans-serif en párrafos y monoespaciada para IPs, además de bordes finos y tarjetas redondeadas. Los cambios de paleta no alteran contenido, imágenes, geometría ni disposición: las tarjetas de experiencia siguen en dos columnas en escritorio y una en móvil; las seis habilidades siguen en tarjetas compactas y la sección de documentos conserva su cuadrícula y enlaces originales.
 
 ## Vista previa de NameMC
 
