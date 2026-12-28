@@ -9,21 +9,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=dd71f02">
+  <link rel="stylesheet" href="./styles.css?v=tabbed-nav-20261227">
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
   <header class="topbar">
     <a class="brand" href="https://github.com/Andre-We" target="_blank" rel="noopener noreferrer" aria-label="Abrir el perfil de GitHub de GreedyEgo en una pestaña nueva"><img class="brand-mark" src="./assets/brand/greedyego-avatar.jpg" alt=""><span>GreedyEgo</span></a>
-    <nav aria-label="Navegación principal">
-      <a class="nav-link" href="#experiencia">Experiencia</a>
-      <a class="nav-link" href="#evidencias">Evidencias</a>
-      <a class="nav-cta" href="#contacto">Conéctame <span aria-hidden="true">↗</span></a>
+    <nav class="site-tabs" role="tablist" aria-label="Navegación principal">
+      <button class="nav-tab" id="tab-presentacion" type="button" role="tab" aria-selected="true" aria-controls="presentacion" tabindex="0" data-view-target="presentacion">Presentación</button>
+      <button class="nav-tab" id="tab-experiencia" type="button" role="tab" aria-selected="false" aria-controls="experiencia" tabindex="-1" data-view-target="experiencia">Experiencia</button>
+      <button class="nav-tab" id="tab-habilidades" type="button" role="tab" aria-selected="false" aria-controls="habilidades" tabindex="-1" data-view-target="habilidades">Habilidades</button>
+      <button class="nav-tab" id="tab-pruebas" type="button" role="tab" aria-selected="false" aria-controls="evidencias" tabindex="-1" data-view-target="pruebas">Pruebas</button>
+      <button class="nav-tab" id="tab-contacto" type="button" role="tab" aria-selected="false" aria-controls="contacto" tabindex="-1" data-view-target="contacto">Contacto</button>
     </nav>
   </header>
 
-  <main id="inicio">
-    <section class="hero section-wrap" aria-labelledby="hero-title">
+  <main id="contenido-principal">
+    <section class="hero section-wrap tab-panel" id="presentacion" role="tabpanel" aria-labelledby="hero-title" tabindex="0" data-view-panel="presentacion">
       <div class="hero-copy">
         <div class="eyebrow"><span class="dot"></span> STAFF o MANAGER</div>
         <h1 id="hero-title">Portafolio<br><span>GreedyEgo</span></h1>
@@ -43,7 +45,7 @@
           </ul>
         </div>
         <div class="hero-actions">
-          <a class="button button-gold" href="#experiencia">Ver experiencia <span aria-hidden="true">↗</span></a>
+          <a class="button button-gold" href="#experiencia" data-open-view="experiencia">Ver experiencia <span aria-hidden="true">↗</span></a>
           <button class="button button-outline copy-discord" type="button" data-copy="GreedyEgo">Discord&nbsp; GreedyEgo <span class="copy-icon" aria-hidden="true">▢</span></button>
         </div>
         <div class="availability"><span><i aria-hidden="true">⌖</i> Colombia GMT-5</span><span><i aria-hidden="true">◷</i> 35 horas semanales</span></div>
@@ -62,7 +64,7 @@
       </aside>
     </section>
 
-    <section class="section-wrap experience" id="experiencia" aria-labelledby="experience-title">
+    <section class="section-wrap experience tab-panel" id="experiencia" role="tabpanel" aria-labelledby="experience-title" tabindex="0" data-view-panel="experiencia" hidden>
       <div class="section-heading"><div><p class="section-kicker">TRAYECTORIA</p><h2 id="experience-title">Experiencia como staff</h2></div><span class="section-count">04 SERVIDORES</span></div>
       <div class="experience-list">
         <article class="experience-card">
@@ -96,7 +98,7 @@
       </div>
     </section>
 
-    <section class="section-wrap skills" id="habilidades" aria-labelledby="skills-title">
+    <section class="section-wrap skills tab-panel" id="habilidades" role="tabpanel" aria-labelledby="skills-title" tabindex="0" data-view-panel="habilidades" hidden>
       <div class="section-heading"><div><p class="section-kicker">CONOCIMIENTOS</p><h2 id="skills-title">Mis habilidades</h2></div></div>
       <div class="skills-grid">
         <article class="skill-panel"><span class="skill-icon" aria-hidden="true">✳</span><p>Elaboración de documentación</p><span class="skill-index">01</span></article>
@@ -114,7 +116,7 @@
       </div>
     </section>
 
-    <section class="section-wrap evidence" id="evidencias" aria-labelledby="evidence-title">
+    <section class="section-wrap evidence tab-panel" id="evidencias" role="tabpanel" aria-labelledby="evidence-title" tabindex="0" data-view-panel="pruebas" hidden>
       <div class="section-heading"><div><p class="section-kicker">DOCUMENTACIÓN</p><h2 id="evidence-title">Evidencias</h2></div><span class="section-count">05 DOCUMENTOS · 01 IMAGEN</span></div>
       <div class="evidence-doc-grid">
         <article class="evidence-doc-card">
@@ -143,7 +145,7 @@
       </div>
     </section>
 
-    <section class="section-wrap contact" id="contacto" aria-labelledby="contact-title">
+    <section class="section-wrap contact tab-panel" id="contacto" role="tabpanel" aria-labelledby="contact-title" tabindex="0" data-view-panel="contacto" hidden>
       <div class="section-heading"><div><p class="section-kicker">HABLEMOS</p><h2 id="contact-title">Contacto</h2></div></div>
       <div class="contact-card">
         <p class="contact-prompt">¿Buscas staff o un manager para tu servidor? Escríbeme.</p>
@@ -152,7 +154,7 @@
       </div>
     </section>
   </main>
-  <footer class="footer section-wrap"><span>GreedyEgo</span><a href="#inicio">Volver al inicio ↑</a></footer>
+  <footer class="footer section-wrap"><span>GreedyEgo</span><a href="#inicio" data-open-view="presentacion">Volver al inicio ↑</a></footer>
   <div class="toast" role="status" aria-live="polite"></div>
   <script src="./script.js" defer></script>
 </body>
